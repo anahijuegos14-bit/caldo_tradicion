@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "675809164948",
+    "project_id": "caldo-tradicion-app",
+    "storage_bucket": "caldo-tradicion-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:675809164948:android:492354ace323c1b3423e81",
+        "android_client_info": {
+          "package_name": "com.example.caldo_tradicion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkDi7Y2LoPL58DQKWSkzECW6Bzq6AWnQM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
